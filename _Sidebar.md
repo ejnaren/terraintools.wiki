@@ -1,4 +1,4 @@
-### [[Home]  
+### [[Home]]  
 ### Guides:  
 [[Getting Started]]
 ### Components:  
