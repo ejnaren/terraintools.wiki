@@ -1,29 +1,13 @@
-#Getting Started using terrain tools.
-
 First of, these tools are made for Rhinoceros and Grasshopper.
 So make sure you have the latest Rhino and GH installed and lets get started.
 
-The folowing is a great little run though of the typical workflow for using the terrain tools.
-Its kept simple by design so if you need more info on a particular component you can find it in the documentation section og this wiki.
+The folowing is a nice little run though of the typical workflow for using the terrain tools.
+Its kept simple by design so if you need more info on a particular component you can find it in the documentation section of this wiki.
 
-
-
-### Getting started:
 To create a terrain you start out by using curves to describe the shape of the terrain.
-You can create a series of curves yourself or you can use contour curves from large CAD files that describe a whole area.  
+You can create a series of curves yourself or you can use contour curves from CAD files that describe an area.  
 
 Its rather easy to explain the workflow by running through each component. If you need to read more about each input and output of the components you can visit the documentation section. Here goes:
-
-### 1: Create Terrain
-You do this by using curves that will form the mesh making out the terrain.
-
-### 2: Edit Terrain
-There are special components to edit the terrain you just created or in fact any mesh terrain that you might find also those that is not created with these tools.
-
-### 3: Bake or Export Terrain
-When you are finished you can either bake the terrain or you can export it as a mesh or simply as a list of XYZ points for use in other software.
-
-There are more tools than those mentioned above. You can find a detailed walkthrough detailing the process as mentioned in this wiki.
 
 
 
