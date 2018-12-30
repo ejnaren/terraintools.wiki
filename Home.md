@@ -2,7 +2,9 @@
 These components help create large mesh terrain formations in Rhinoceros easily be using curves and Grasshopper.  
 This toolbox consists of several components to help create, edit and export these formations in and from Rhino. The 
 components can be changed to get different results as shown in the introduction section.
-You can find the guide here: LINK
+You can find the guide here:
+
+### [[Intro Guide]]
 
 For more info on each component visit the docs page: LINK
 
