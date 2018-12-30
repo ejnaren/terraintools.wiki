@@ -1,5 +1,5 @@
 ### [[Home]]  
 ### Guides:  
-[[Getting Started]]
+[[Intro Guide]]
 ### Components:  
 Coming
