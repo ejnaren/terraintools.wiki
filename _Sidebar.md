@@ -2,14 +2,13 @@
 ### Guides:  
 [[Intro Guide]]  
 [[Terrain from contours]]  
-[[Edit Existing terrain]]  
+[[Edit existing terrain]]  
 [[Chaining for detailing]]  
 [[Creating roads]]  
 [[Creating different zones]]  
 [[Analyzing terrains]]  
 [[Exporting to Revit]]  
 ### Components:  
-[[Creating Terrain]]  
-[[Analyzing Terrain]]  
-[[Curve Utilities]]  
-[[Terrain Utilities]]  
+[[Terrain Components]]  
+[[Curve Components]]  
+[[Utility components]]  
