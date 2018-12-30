@@ -1,4 +1,4 @@
-# Creating a terrain mesh from contour curves
+### Step 1: Feed the "Create Terrain" component
 
 To create a terrain from a set of contour curves you will use the "Create Terrain" component.
 In this example the we use "contours" as in flat curves that describe the terrain.  
@@ -8,6 +8,8 @@ Its important to note that the component does not care if the curves are not fla
 
 You feed the contour curves into the component via the [Crvs] input.  
 You can do this directly or ie. use the "pipeline" component of Grasshopper to create a realtime link to creating your terrain when you draw you curves.
+
+### Step 2: Set the resolution.
 
 You also need to set the [Res] input to something reasonable. This is simply the approx. distance between the sampled points on the curves that will make up the vertices on your terrain mesh.  
 A goo rule of thumb here is to use a value that is somewhere near the average distance between you contour curves when seen from above (on the XY plane).
