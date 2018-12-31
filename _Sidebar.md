@@ -2,6 +2,7 @@
 ### Guides:  
 [[Intro Guide]]  
 [[Terrain from contours]]  
+[[Terrain from freeform curves]]  
 [[Edit existing terrain]]  
 [[Chaining for detailing]]  
 [[Creating roads]]  
