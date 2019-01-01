@@ -11,7 +11,9 @@ For more info on each component visit the docs page: LINK
 ## Installation:
 All the terrain tools are independant Grasshopper components. They are easily used by copying them from the TerrainTools.gh file. If you want to have them in the toolshelf of Grasshopper you can copy them into the User Object folder like any other comonent.
 
-You can download the tools from the "components" directory: LINK
+You can download the tools from the "components" directory:
+
+[Download Components](https://github.com/ejnaren/terraintools/tree/master/Components)
 
 ## Troubles or ideas?
 If you find any bugs or problems or you just have ideas for ways to inprove these tools, just add an issue:  
