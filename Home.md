@@ -13,9 +13,9 @@ All the terrain tools are independant Grasshopper components. They are easily us
 
 You can download the tools from the "components" directory:
 
-[Download Components](https://github.com/ejnaren/terraintools/tree/master/Components)
+### [Download Components](https://github.com/ejnaren/terraintools/tree/master/Components)
 
 ## Troubles or ideas?
 If you find any bugs or problems or you just have ideas for ways to inprove these tools, just add an issue:  
-[Report an issue](https://github.com/ejnaren/terraintools/issues)
+### [Report an issue](https://github.com/ejnaren/terraintools/issues)
 I will look into all issues as fast as I can manage. Thanks.
