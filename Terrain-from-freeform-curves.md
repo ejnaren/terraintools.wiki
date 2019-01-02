@@ -6,7 +6,7 @@ Or you can draw any kind of shapes that tilt and toss and the component will cre
 
 [IMAGE: Freeform terrain around house + 2 other scenarios]
 
-Only restriction to note is that the curves cannot cross each other. Or rather they can nad the components wont even complaint about it but if the point where the curves cross each other is not at the same height the tools will have a tough time figuring out you one curve height is more important than another and it will create a messed up terrain mesh.
+Only restriction to note is that the curves cannot cross each other. Or rather they can and the components wont even complaint about it but if the point where the curves cross each other is not at the same height the tools will have a tough time figuring out you one curve height is more important than another and it will create a messed up terrain mesh.
 When chaining "Edit Terrain" components curves from one component can overlap curves from others though as the last curve will allways take precedence.
 
 Thats it. Go make some freeform terrains!
