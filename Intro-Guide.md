@@ -38,43 +38,5 @@ The difference bewteen the two is that one actually splits the mesh faces (which
 [IMAGE: Split Terrain comp]
 
 These few components actually make up the core of the tools for creating and manipulating the terrain.  
-But there are also some components to help analyze the terrain you work with:
-
-### "Terrain Contours:
-This component creates contour curves from the terrain based on a certain height distance. These can be smoothed for a little more visually pleasing style by sacrificing a little accuracy to the original mesh.
-
-[IMAGE:Terrain Contours]
-
-### "Terrain Slope":
-To visualize how steep the terrain you create is, you can use the "Terrain Slope" component. It will colour the mesh based on the angle of the mesh from horizontal.
-
-[IMAGE:Terrain Slope]
-
-### "Terrain Diff":
-When you adapt one terrain based on another it can be useful to visualize the difference from on mesh to another.
-The "Terrain Diff" component does this by measuring the difference in height between the two meshes.
-
-[IMAGE:Terrain Diff]
-
-Apart from the tools to work on the mesh terrain itself there are also some utility tools to work with the curves that form the base for the terrain creation.  
-
-### "Curve elevation":
-This simple component shows the height of a curve along its length to help control the height of the terrain while you create it.
-
-[IMAGE:Curve Elevation]
-
-### "Project to terrain":
-This component projects a set of curves horizontally onto the terrain surface.
-
-[IMAGE:Project to terrain]
-
-### "Curve on terrain"
-This component creates a loose copy of a curve on a terrain surface. Useful for creating smooth paths or roads.
-
-[IMAGE:Curve on terrain]
-
-### "Terrain Pts":
-This component creates a list of XYZ coordinates for each point defining the mesh terrain.  
-This is very useful to transfer your terrain to other applications that might not support the mesh directly, ie. Revit.
-
-[IMAGE:Terrain Pts]
+But there are also some components to help you work with curves, analyze the terrain you are working on or exporting it to other applications.  
+Follow the additional guides to learn more.
