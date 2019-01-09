@@ -11,8 +11,8 @@ Its rather easy to explain the workflow by running through each component. If yo
 ### 1: Create Terrain:
 You use the "CREATE TERRAIN" components to create a mesh terrain from a set of curves. You can set the initial degree of details in the resolution input. The resolution is based on the document units. So if you work in meters a resolution of 5 means the terrain would be defined by points at approximately 5m along each of the input curves.
 
-![Create Terrain components](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Create%20Terrain%20Components.png)
 ![Create Terrain geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Create%20Terrain%20Geometry.png)
+![Create Terrain components](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Create%20Terrain%20Components.png)
 
 In the above example we create a terrain by feeding contour curves into the Create Terrain component (A) and get the mesh terrain out as a result (B).  
 When you have created a terrain you can now export it as you wish or further detail and analyse it with the following other terrain tools:
