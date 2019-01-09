@@ -21,7 +21,8 @@ When you have created a terrain you can now export it as you wish or further det
 If you are not satisfied with the initial terrain or you need to have areas with more  or less detail you can adapt areas of the terrain created by putting the terrain mesh through the "EDIT TERRAIN" component.
 This works in much the same way as when you create terrain from scratch but instead works on an existing mesh terrain and modifying it.  
 
-[IMAGE:Edit Terrain Comp]
+![Create Terrain geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Terrain%20Geometry.png)
+![Create Terrain geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Terrain%20Components.png)
 
 In the above example we added a house and therefore edit the terrain we just created by adding a driveway and a flat area at the back of the house.  
 You can get quite far with just these two components by chaining more "EDIT TERRAIN" components after each other with more and more detailing.
