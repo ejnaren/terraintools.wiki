@@ -27,7 +27,8 @@ This works in much the same way as when you create terrain from scratch but inst
 In the above example we added a house and therefore edit the terrain we just created by adding a driveway and a flat area at the back of the house.  
 You can get quite far with just these two components by chaining more "EDIT TERRAIN" components after each other with more and more detailing.
 
-[IMAGE: Chained Edit Terrain comp]
+![Create Terrain geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Chain%20Terrain%20Geometry.png)
+![Create Terrain geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Chain%20Terrain%20Components.png)
 
 In the above example we further edit the terrain by adding a flat area in front of the house as well by chaining the first edited terrain with another Edit Terrain component. Notice that the terrain near the curve is following the curve but there is some terrain sticking up near the house because it is too far away from the curve to be affected by it.
 
