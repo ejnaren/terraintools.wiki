@@ -11,8 +11,10 @@ Its rather easy to explain the workflow by running through each component. If yo
 ### 1: Create Terrain:
 You use the "CREATE TERRAIN" components to create a mesh terrain from a set of curves. You can set the initial degree of details in the resolution input. The resolution is based on the document units. So if you work in meters a resolution of 5 means the terrain would be defined by points at approximately 5m along each of the input curves.
 
-[IMAGE:Create terrain comp]
+![Create Terrain components](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Create%20Terrain%20Components.png)
+![Create Terrain geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Create%20Terrain%20Geometry.png)
 
+In the above example we create a terrain by feeding contour curves into the Create Terrain component (A) and get the mesh terrain out as a result (B).  
 When you have created a terrain you can now export it as you wish or further detail and analyse it with the following other terrain tools:
 
 ### 2: Edit Terrain:
@@ -21,9 +23,12 @@ This works in much the same way as when you create terrain from scratch but inst
 
 [IMAGE:Edit Terrain Comp]
 
+In the above example we added a house and therefore edit the terrain we just created by adding a driveway and a flat area at the back of the house.  
 You can get quite far with just these two components by chaining more "EDIT TERRAIN" components after each other with more and more detailing.
 
 [IMAGE: Chained Edit Terrain comp]
+
+In the above example we further edit the terrain by adding a flat area in front of the house as well by chaining the first edited terrain with another Edit Terrain component. Notice that the terrain near the curve is following the curve but there is some terrain sticking up near the house because it is too far away from the curve to be affected by it.
 
 ### 3: "Flatten Terrain"
 Sometimes you need a larger area of the mesh adapted or flattened. This can be tedious to do with the open curves approach mentioned above.  
@@ -31,11 +36,15 @@ This problem can be solved with the "FLATTEN TERRAIN" component. This component 
 
 [IMAGE: Flatten Terrain comp]
 
+In the above example we make the area under the house flat by using the Flatten Terrain component.
+
 ### "Split Terrain" and "Seperate Terrain":
 These two components makes it possible to divide the terrain into smaller areas. This is very useful for isolating editing of a large mesh for performance reasons or just to have different areas of the terrain have different functions, like Roads, fields and water.
 The difference bewteen the two is that one actually splits the mesh faces (which is performance heavy) and the other one sorts the mesh faces based on the inclusion inside an area. Knowing when to use each is very important to get a nice, smooth performance while editing large terrains.
 
 [IMAGE: Split Terrain comp]
+
+In the above example we split the driveway into its own area using the Split Terrain component.
 
 These few components actually make up the core of the tools for creating and manipulating the terrain.  
 But there are also some components to help you work with curves, analyze the terrain you are working on or exporting it to other applications.  
