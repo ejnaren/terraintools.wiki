@@ -15,7 +15,7 @@ You can do this directly or ie. use the "pipeline" component of Grasshopper to c
 You also need to set the [Res] input to something reasonable. This is simply the approx. distance between the sampled points on the curves that will make up the vertices on your terrain mesh.  
 A goo rule of thumb here is to use a value that is somewhere near the average distance between you contour curves when seen from above (on the XY plane).
 
-[IMAGE: 3 different Res settings]
+![Different resolutions](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/terrain%20from%20contours%20steps%20resolution.jpg)
 
 And of course be sure to take into account the units your rhino file is using. If you file is using mullimeters but you input "5" into the [Res] component because you meant 5 meters between each sample point... you will get a lot (!) of vertices on your mesh and Rhino might very well decise to stop cooperating. Fair warning.
 
