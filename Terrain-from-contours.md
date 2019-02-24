@@ -5,7 +5,7 @@ In this example we use "contours" as in flat curves that describe the terrain.
 Its important to note that the component does not care if the curves are not flat as long as they are not on top of eac other. Contour lines do never cross each other.
 
 ![Create Terrain geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Create%20Terrain%20Geometry.png)
-![Create Terrain components](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Create%20Terrain%20Components.png)
+![Create Terrain components](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Create%20Terrain%20Resolutions.png)
 
 You feed the contour curves into the component via the [Crvs] input.  
 You can do this directly or ie. use the "pipeline" component of Grasshopper to create a realtime link to creating your terrain when you draw you curves.
