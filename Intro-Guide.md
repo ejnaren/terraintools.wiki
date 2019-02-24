@@ -36,7 +36,8 @@ In the above example we further edit the terrain by adding a flat area in front 
 Sometimes you need a larger area of the mesh adapted or flattened. This can be tedious to do with the open curves approach mentioned above.  
 This problem can be solved with the "FLATTEN TERRAIN" component. This component works with closed curves and creates a linear area of levelled terrain inside the curve.
 
-[IMAGE: Flatten Terrain comp]
+![Flatten Terrain Geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Flatten%20Terrain%20Geometry.png)
+![Flatten Terrain Components](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Flatten%20Terrain%20Components.png)
 
 In the above example we make the area under the house flat by using the Flatten Terrain component.
 
