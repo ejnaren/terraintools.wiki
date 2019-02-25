@@ -4,7 +4,7 @@ To edit a mesh terrain you of course need a mesh terrain to edit.
 There are lots of ways to get one, but most often you either reference an existing mesh directly from rhino or you can use the mesh terrain output from one of the other components of the Terrain Tools.  
 To edit this terrain you feed it into the [Mesh] input of the "Edit Terrain" component.  
 
-[IMAGE: Mesh terrain + component]
+![Edit Terrain Component](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Terrain%20Components.png)
 
 ### Step 2: Design you edits
 
