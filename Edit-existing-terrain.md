@@ -30,7 +30,8 @@ In the following example we have added another Edit Terrain component after the 
 Notice that the [Res] input is not only affecting 3 meters and makes a smaller edit to the terrain.  
 Also notice that the road and the path curves cross each other.
 There is no need to seperate the path area as it only affects the terrain "after" the road has edited it.  
-Therefore it is easy to plan the heirarchy of your terrain edits. 
+Therefore it is easy to plan the heirarchy of your terrain edits.  
+You can add as many terrian edits as you want. More on this in the "Chaining components" guide. 
 
 ![Edit Terrain Component](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Existing%20Terrain%202.png)
 
