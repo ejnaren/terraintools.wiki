@@ -16,7 +16,6 @@ The component also wants a [Res] input. This is the same as when creating a terr
 The [Res] input of the "Edit Terrain" curve is seperate from the one in the "Create Terrain" component and you can therefore create areas with finer detailing by using smaller [Res] values. More on this in the "Chaining components" guide.  
 
 ![Edit Terrain Component](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Existing%20Terrain%201.png)
-![Edit Terrain Component](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Terrain%20Components.png)
 
 ## Step 3: Adjust the affected radius
 
@@ -24,6 +23,5 @@ The last step is to decide the distance from the editing curves you want the ter
 You set the [Radius] input to the distance you want the the curves to have an effect. Say for intance that you input "5" into the [Radius] input in a rhino file with meters as units. The curve will then change the terrain and control its shape but only withing 5 meters of itself.
 
 ![Edit Terrain Component](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Existing%20Terrain%202.png)
-![Edit Terrain Component](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Terrain%20Components.png)
 
 And thats it. You can now go and edit the digital world as you see fit.
