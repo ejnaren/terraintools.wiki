@@ -17,6 +17,6 @@ To do this you simply input the output from either the "Create Terrain", "Edit T
 
 And as the "Edit Terrain" component outputs a new mesh terrain you can potentially add as many "links" to this chain as you want untill you have the terrain detail you want
 
-[IMAGE: Large terrain -> local Roads -> sub roads -> house fit]
+![Create Terrain components](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Chain%20Multiple%20Components.png)
 
 Actually there no more to it than that. So thats it. Go chain some terrains!
