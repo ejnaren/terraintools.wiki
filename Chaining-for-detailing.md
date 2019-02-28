@@ -13,7 +13,8 @@ The answer is that you often create large terrains at one resolution and then re
 This can improve performance and quality of your workflow a lot.  
 To do this you simply input the output from either the "Create Terrain", "Edit Terrain" or "Flatten Terrain" component into another "Edit Terrain" or "Flatten Terrain" component.
 
-[IMAGE: Terrain with local refinement]
+![Create Terrain geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Chain%20Terrain%20Geometry.png)
+![Create Terrain components](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Chain%20Terrain%20Components.png)
 
 And as the "Edit Terrain" component outputs a new mesh terrain you can potentially add as many "links" to this chain as you want untill you have the terrain detail you want
 
