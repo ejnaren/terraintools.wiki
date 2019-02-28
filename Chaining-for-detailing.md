@@ -4,7 +4,8 @@ The "Create terrain" component outputs a mesh terrain.
 The "Edit terrain" takes a mesh terrain and again spits out a mesh terrain.  
 So its possible to feed the mesh output from one component into another. This is chaining.
 
-[IMAGE: Create terrain -> edit terrain]
+![Create Terrain geometry](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Terrain%20Geometry.png)
+![Create Terrain components](https://github.com/ejnaren/terraintools/raw/master/Docs/Imgs/Edit%20Terrain%20Components.png)
 
 But if you create a terrain from a set of curves why would you want to edit it right after you created it?  
 Why would you want to chain these components?  
