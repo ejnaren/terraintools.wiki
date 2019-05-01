@@ -1,10 +1,4 @@
-There are several tools to analyse the mesh terrain you create while you create it.  
-
-### Creating Terrain Contours:
-You can create contours of a terrain by inputting the terrain mesh into the "Terrain Contours" component.  
-This will create curves from horizontal sections of the mesh at a given distance between each other that you set.
-
-[IMAGE: Terrain contours]
+There are some tools to analyse the mesh terrain you create while you create it.  
 
 ### Comparing two terrains against each other:
 You can compare one terrain mesh against another one by using the "Terrain Diff" component. This will compare each vertex point of one mesh to the corresponding point on another. It shown the height difference on the Z axis from one terrain to the other and can therefore tell you how much one terrain differs from the other in its height.  
