@@ -1,8 +1,8 @@
-You can use the "Seperate Terrain" and "Split Terrain" components to create different zones or areas of a single mesh terrain. It is also very useful to isolate smalle areas of a terrain for better performance. 
+You can use the "Seperate Terrain" and "Split Terrain" components to create different zones or areas of a single mesh terrain. It is also very useful to isolate small areas of a terrain for better performance. 
 
 ### Step 1: Get a curve for the seperation
 
-If you have a mesh you want to split inmto two areas, you first need to have a curve that shows where you want the border between the two areas to be. This curve needs to be closed or otherwise the splitting algorithm does not know how to sort faces from one side of the curve from the other. But it does not need to be lying on the mesh terrain and can be a totally flat curve hanging in above the terrain is you want. 
+If you have a mesh you want to split into two areas, you first need to have a curve that shows where you want the border between the two areas to be. This curve needs to be closed or otherwise the seperation algorithm does not know how to sort faces from one side of the curve from the other. But it does not need to be lying on the mesh terrain and can be a totally flat curve hanging in above the terrain if you want. 
 
 [IMAGE: Seperated terrain + road]
 
